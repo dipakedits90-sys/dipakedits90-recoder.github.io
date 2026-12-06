@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dipakedits90_sys.twa",
+        "sha256_cert_fingerprints": ["3B:E2:CD:4F:03:22:9E:75:7E:BD:0C:33:19:A2:23:40:17:47:34:9E:AE:46:16:0C:7B:34:13:61:09:2A:51:17"]
+      }
+    }]
